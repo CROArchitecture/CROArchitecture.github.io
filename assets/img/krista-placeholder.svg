@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">Placeholder to be replaced with Krista MacDonald's portrait.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDE7F6"/>
+      <stop offset="1" stop-color="#DDEAF4"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" rx="60" fill="url(#g)"/>
+  <circle cx="450" cy="405" r="145" fill="#F8F5F1" opacity=".9"/>
+  <path d="M210 980c30-220 130-340 240-340s210 120 240 340" fill="#F8F5F1" opacity=".9"/>
+  <ellipse cx="450" cy="500" rx="330" ry="105" fill="none" stroke="#D8BE8A" stroke-width="12" transform="rotate(-10 450 500)" opacity=".7"/>
+  <text x="450" y="1030" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#4F5668">Krista portrait — replace this file</text>
+</svg>

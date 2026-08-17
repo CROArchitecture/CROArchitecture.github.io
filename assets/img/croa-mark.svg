@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">CROA orbital mark</title>
+  <desc id="desc">A simple circular form with a diagonal orbit line.</desc>
+  <circle cx="32" cy="32" r="14" fill="#D8BE8A"/>
+  <ellipse cx="32" cy="32" rx="28" ry="9.5" fill="none" stroke="#4F5668" stroke-width="2.8" transform="rotate(-12 32 32)"/>
+  <ellipse cx="32" cy="32" rx="23" ry="7.5" fill="none" stroke="#C9B6D9" stroke-width="1.6" transform="rotate(-12 32 32)"/>
+</svg>
